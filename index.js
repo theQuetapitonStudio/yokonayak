@@ -26,7 +26,7 @@ async function loadGame() {
 }
 
 const musicas = {
-    sm: new Audio("./music/SMMP3.mp3"),
+    sm: new Audio("./musicas/SMMP3.mp3"),
 }
 
 const sons = {
